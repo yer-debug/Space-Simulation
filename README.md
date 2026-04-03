@@ -17,3 +17,12 @@ You can use your own planet images (`.jpg` or `.png`) to make the simulation loo
 ---
 
 ## Project Structure
+space_sim/
+│
+├── main.py # Main simulation file
+├── solar_system.py # Logic for planets and orbits
+├── assets/ # Images (planets, sun, etc.)
+│ ├── sun.png
+│ ├── earth.png
+│ └── mars.png
+└── README.md # Project documentation
